@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://gyulab.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://gyulab.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-10-22T18:41:41+00:00</updated><id>https://gyulab.github.io/feed.xml</id><title type="html">Gyujun Jeong</title><subtitle>Gyujun Jeong&apos;s Portfolio Website
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://gyulab.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://gyulab.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-08T20:06:09+00:00</updated><id>https://gyulab.github.io/feed.xml</id><title type="html">Gyujun Jeong</title><subtitle>Gyujun Jeong&apos;s Portfolio Website
 </subtitle><entry><title type="html">Agentic TCAD Calibration: From the Paper to a Reproducible Open Demo</title><link href="https://gyulab.github.io/blog/2026/agentic-workflow-tcad/" rel="alternate" type="text/html" title="Agentic TCAD Calibration: From the Paper to a Reproducible Open Demo" /><published>2026-08-13T13:00:00+00:00</published><updated>2026-08-13T13:00:00+00:00</updated><id>https://gyulab.github.io/blog/2026/agentic-workflow-tcad</id><content type="html" xml:base="https://gyulab.github.io/blog/2026/agentic-workflow-tcad/"><![CDATA[<p><strong>Paper</strong>: <a href="https://arxiv.org/abs/2609.12184" target="_blank">Agentic TCAD Calibration Workflow for Oxide Semiconductor Transistors (arXiv:2609.12184)</a><br />
 <strong>Demo Code</strong>: <a href="https://github.com/gyulab/agentic-TCAD-calibration-public" target="_blank">github.com/gyulab/agentic-TCAD-calibration-public</a><br /><br /></p>
 
@@ -385,12 +385,12 @@ $$</center>
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/hUIz8ZxcY7w" frameborder="0" allowfullscreen=""></iframe></center>
 <p><br /></p>
 
-<p><strong>Paper (ICMC 2026)</strong>: <a href="https://arxiv.org/abs/2603.06881" target="_blank">Physics-informed AI Accelerated Retention Analysis of Ferroelectric Vertical NAND: From Day-Scale TCAD to Second-Scale Surrogate Model (arXiv:2603.06881)</a><br />
+<p><strong>Paper (ICMC 2026)</strong>: <a href="https://ieeexplore.ieee.org/document/11796413" target="_blank">Physics-informed AI Accelerated Retention Analysis of Ferroelectric Vertical NAND: From Day-Scale TCAD to Second-Scale Surrogate Model (IEEE Xplore)</a><br />
+<strong>Journal Extension (IEEE JEDS, under review)</strong>: <a href="https://arxiv.org/abs/2612.07765" target="_blank">Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction (arXiv:2612.07765)</a><br />
 <strong>Demo Code</strong>: <a href="https://github.com/gyulab/PINO-for-Semiconductor" target="_blank">github.com/gyulab/PINO-for-Semiconductor</a><br />
 <strong>Tutorial Slides</strong>: <a href="https://github.com/gyulab/PINO-for-Semiconductor/blob/main/docs/AI-Surrogate-modeling-tutorial.pdf" target="_blank">AI-Surrogate-modeling-tutorial.pdf</a><br /><br /></p>
 
 <p>This work is a collaboration between <strong>Georgia Tech</strong>, <strong>Samsung Electronics</strong>, and <strong>NVIDIA</strong>, and was presented at ICMC (International Compact Modeling Conference) 2026!
-Note) We are preparing for the journal extension, stay tuned for updates!
 <img src="/assets/img/icmc-presenting.jpg" alt="icmc-conference" title="image" class="profile" /><br /></p>
 
 <h1 id="motivation-tcad-bottleneck-for-fe-vnand-retention-analysis">Motivation: TCAD Bottleneck for Fe-VNAND Retention Analysis</h1>
